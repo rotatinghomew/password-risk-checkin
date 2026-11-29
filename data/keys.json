@@ -1,0 +1,32 @@
+{
+  "relay-west": {
+    "crv": "Ed25519",
+    "x": "oWaf2vFxzxt7yqg-JgEDcHJL9Fg_3SXOkrnS5lRK1Y4",
+    "kty": "OKP"
+  },
+  "relay-east": {
+    "crv": "Ed25519",
+    "x": "nZqHs2bywVOUplYgelmp3hql2XUsYlW0q0yCnRTq2fc",
+    "kty": "OKP"
+  },
+  "accounts": {
+    "crv": "Ed25519",
+    "x": "CqVAGRgFKJx3wKm7VGgzRqX20_e9u4BciOCvf4TN0CM",
+    "kty": "OKP"
+  },
+  "checkin": {
+    "crv": "Ed25519",
+    "x": "NNHEtNB-d6Z-fbfjnfRr4lh8qqwWPFdK0UPlTcmkw7k",
+    "kty": "OKP"
+  },
+  "key-17": {
+    "crv": "Ed25519",
+    "x": "U12a-iMjstwQT0lmJNoAzEfrQpDX906Svu0WduFfC8E",
+    "kty": "OKP"
+  },
+  "key-29": {
+    "crv": "Ed25519",
+    "x": "d-fKh49LWWliXkpU6WtsyOQpWR4E7TSzzXWPP5fQIYo",
+    "kty": "OKP"
+  }
+}

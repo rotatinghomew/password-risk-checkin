@@ -1,0 +1,168 @@
+{
+  "facts": {
+    "people": [
+      [
+        "skater-17",
+        "login-17",
+        "key-17"
+      ],
+      [
+        "skater-29",
+        "login-29",
+        "key-29"
+      ]
+    ],
+    "entrypoints": [
+      [
+        "relay-west",
+        1,
+        35
+      ],
+      [
+        "relay-east",
+        2,
+        37
+      ]
+    ],
+    "checkins": [
+      [
+        "west-session",
+        "relay-west",
+        30,
+        68
+      ],
+      [
+        "east-session",
+        "relay-east",
+        42,
+        85
+      ]
+    ],
+    "risk_sets": [
+      [
+        "risk-r1",
+        1,
+        10,
+        "弱口令仅限合成资料"
+      ],
+      [
+        "risk-r2",
+        2,
+        40,
+        "本版替换上一版"
+      ]
+    ],
+    "synthetic_passwords": [
+      [
+        "old-17",
+        "test-only-1999"
+      ],
+      [
+        "new-17-a",
+        "test-only-race"
+      ],
+      [
+        "new-17-b",
+        "test-only-turn-492"
+      ],
+      [
+        "other-29",
+        "test-only-other-247"
+      ]
+    ],
+    "risk_matches": [
+      [
+        "risk-r1",
+        "old-17"
+      ],
+      [
+        "risk-r2",
+        "old-17"
+      ],
+      [
+        "risk-r2",
+        "new-17-a"
+      ]
+    ]
+  },
+  "observations": [
+    {
+      "arrived_at": 32,
+      "issuer": "relay-west",
+      "kind": "catalog-observed",
+      "id": "local-r1",
+      "claims": {
+        "revision": "risk-r1"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InJlbGF5LXdlc3QifQ.eyJpc3MiOiJyZWxheS13ZXN0IiwicmVmIjoibG9jYWwtcjEiLCJraW5kIjoiY2F0YWxvZy1vYnNlcnZlZCIsInJldmlzaW9uIjoicmlzay1yMSJ9.mXBln3ASNYYpNqEGFlMmTIT1Mm28J9agUTYevG07sjpt-7_wNESaPrLWQMI_p41ijoG126U_iPfDfJI6wuTUAg"
+    },
+    {
+      "arrived_at": 37,
+      "issuer": "relay-east",
+      "kind": "catalog-observed",
+      "id": "local-r2",
+      "claims": {
+        "revision": "risk-r2"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InJlbGF5LWVhc3QifQ.eyJpc3MiOiJyZWxheS1lYXN0IiwicmVmIjoibG9jYWwtcjIiLCJraW5kIjoiY2F0YWxvZy1vYnNlcnZlZCIsInJldmlzaW9uIjoicmlzay1yMiJ9.wpVYFHQcPCzgtgUCDBZk7eoApv8o3YlDF0oAyxFinLdNSxePPnFcYalYXdvDzwqAgjBmv_LTUAhggrkbcavbCw"
+    },
+    {
+      "arrived_at": 39,
+      "issuer": "accounts",
+      "kind": "reset-accepted",
+      "id": "change-1",
+      "claims": {
+        "account": "login-17",
+        "attempt": "new-17-a",
+        "entrance": "relay-west"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImFjY291bnRzIn0.eyJpc3MiOiJhY2NvdW50cyIsInJlZiI6ImNoYW5nZS0xIiwia2luZCI6InJlc2V0LWFjY2VwdGVkIiwiYWNjb3VudCI6ImxvZ2luLTE3IiwiYXR0ZW1wdCI6Im5ldy0xNy1hIiwiZW50cmFuY2UiOiJyZWxheS13ZXN0In0.YylL4mNK0MbYAsxFHskwoutaejfE6sKbLMkzVzX8qTFIZKgKJCnVWhJVs6IPlK6opRGsUwRv5McINO_DUCfYAA"
+    },
+    {
+      "arrived_at": 41,
+      "issuer": "relay-west",
+      "kind": "catalog-observed",
+      "id": "local-r3",
+      "claims": {
+        "revision": "risk-r2"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InJlbGF5LXdlc3QifQ.eyJpc3MiOiJyZWxheS13ZXN0IiwicmVmIjoibG9jYWwtcjMiLCJraW5kIjoiY2F0YWxvZy1vYnNlcnZlZCIsInJldmlzaW9uIjoicmlzay1yMiJ9.4jG7ZxclEydmKqD_unuHMA1nVddUtmNyh09GnPqgY0pfpuQXBGWOr_RrZS7b2nDstn_22h5jA2Tj0yHbjn_kCQ"
+    },
+    {
+      "arrived_at": 43,
+      "issuer": "relay-east",
+      "kind": "reset-visible",
+      "id": "change-2",
+      "claims": {
+        "account": "login-17",
+        "request": "change-1",
+        "source_time": 42
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InJlbGF5LWVhc3QifQ.eyJpc3MiOiJyZWxheS1lYXN0IiwicmVmIjoiY2hhbmdlLTIiLCJraW5kIjoicmVzZXQtdmlzaWJsZSIsImFjY291bnQiOiJsb2dpbi0xNyIsInJlcXVlc3QiOiJjaGFuZ2UtMSIsInNvdXJjZV90aW1lIjo0Mn0.39Fo4JKP1QMTo4eXluHE_O4lKGfO7MTJLIdiIOc_q4eAR8JQ49RBRbaqw9UuRZ-jUj6eKJmeddCzSpFhWoZ2Cw"
+    },
+    {
+      "arrived_at": 45,
+      "issuer": "checkin",
+      "kind": "factor-proof",
+      "id": "challenge-2",
+      "claims": {
+        "account": "login-17",
+        "factor": "key-17",
+        "event": "east-session"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImNoZWNraW4ifQ.eyJpc3MiOiJjaGVja2luIiwicmVmIjoiY2hhbGxlbmdlLTIiLCJraW5kIjoiZmFjdG9yLXByb29mIiwiYWNjb3VudCI6ImxvZ2luLTE3IiwiZmFjdG9yIjoia2V5LTE3IiwiZXZlbnQiOiJlYXN0LXNlc3Npb24ifQ.J5Uo5h74Lb-1AGhfk08ITKyl7U1hSob8zu6F3_SWfmqMnfI2UeGC0LhTcbhYkxRSiDLAxw7ZpHptHwyY6h47Cw"
+    },
+    {
+      "arrived_at": 49,
+      "issuer": "checkin",
+      "kind": "confirmed",
+      "id": "ack-1",
+      "claims": {
+        "person": "skater-17",
+        "event": "east-session",
+        "confirmation": "seen-17"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImNoZWNraW4ifQ.eyJpc3MiOiJjaGVja2luIiwicmVmIjoiYWNrLTEiLCJraW5kIjoiY29uZmlybWVkIiwicGVyc29uIjoic2thdGVyLTE3IiwiZXZlbnQiOiJlYXN0LXNlc3Npb24iLCJjb25maXJtYXRpb24iOiJzZWVuLTE3In0.g9KLgu5wI2jxmNg8eofBdzaMudWbM_0xFx-GRBxSRD_TZIev5FhoscqeHjg1yrSo8UJc1j-z4sdokOAGL15YCg"
+    }
+  ]
+}
